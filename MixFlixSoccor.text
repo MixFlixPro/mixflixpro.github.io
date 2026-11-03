@@ -1,30 +1,32 @@
 Privacy Policy for MixFlixSoccor
-Last updated November 3, 2026
+Last updated November 4, 2026
 
-GroupNoda provides MixFlixSoccor, a free, ad-supported app for following football scores, match schedules, match details, competitions, and news. This Privacy Policy explains how information is handled when you use the app.
-1. Information stored on your device
-The app stores your favorites, which may include teams, competitions, matches, and players, on your device so that you can access them again. You can remove individual favorites from the app. Clearing the app’s storage removes its locally stored favorites and preferences.
+GroupNoda provides MixFlixSoccor, a free, ad-supported Android app for following football scores, match schedules, results, match statistics, competitions, and football news. This policy explains what information is handled when you use the app, why it is used, and how to manage it.
+1. Favorites and preferences
+MixFlixSoccor stores your favorites and app preferences on your device. Your favorites may include teams, competitions, matches, and players you choose to save. The app uses this information to show your saved selections and remember your preferences.
+
+You can remove individual favorites from the app. You can also clear the app’s storage in Android settings to remove its locally stored favorites and preferences.
 2. Football content and app configuration
-The app connects to online services to retrieve scores, schedules, statistics, news, images, and app configuration. We use Firebase to deliver remote app settings, including advertising configuration. When your device connects to these services or to external content providers, the receiving service may process technical information such as your IP address, request headers, and request time to deliver the requested content, operate its service, and maintain security.
+The app connects to online content providers to retrieve football information, including scores, schedules, match events, statistics, news, and images. It uses Google Firebase and Cloud Firestore to retrieve app configuration, including advertising settings.
 
-If you open a link to an external website from the app, that website handles your information under its own privacy policy. External websites and embedded content may use cookies or similar technologies.
-3. Advertising
-The app uses Google AdMob and Wortise to request and display ads. Wortise may deliver ads through its mediation partners. Depending on the provider, your device settings, and your privacy choices, advertising services may collect or receive your IP address, device or advertising identifiers, information about interactions with ads or the app, and diagnostic information. They may use this information to deliver and measure ads, personalize ads where applicable, and detect fraud or invalid traffic.
+When the app makes a network request, the receiving service may process technical information such as your IP address, request headers, and the time of the request. The service may use this information to deliver the requested content, operate its systems, and protect them against misuse.
+3. Advertising and third-party providers
+MixFlixSoccor uses Google AdMob and Wortise to display ads. Wortise may serve ads through its enabled mediation partners. These providers may receive or collect information such as your IP address, device or advertising identifiers, interactions with the app or ads, and diagnostic information related to ad delivery.
 
-Where a consent prompt is shown, you can use it to make advertising privacy choices. Where the app makes privacy options available after your initial choice, you can use those options to review or change it. You can also manage your advertising ID through Android settings. Limiting personalized advertising may still allow ads to appear.
+Advertising providers may use this information to deliver ads, measure their performance, detect invalid traffic, and personalize ads where permitted. The information processed depends on the provider, your device settings, and your privacy choices.
 
-Google Privacy Policy
-4. Information you provide when contacting us
-If you email us, we receive your email address and the information you choose to include. We use it to respond to your request, investigate the issue you report, and follow up as needed.
-5. Retention and deletion
-Favorites and preferences stored on your device remain there until you remove them or clear the app’s storage. We retain support correspondence for as long as needed to respond and resolve the issue, and longer where required by law. Third-party providers handle retention and deletion of the information they collect under their own policies.
+When the app presents an advertising consent prompt, you can make your choices there. If the app displays a privacy options control after your initial choice, you can use it to review or change that choice. You can also manage your advertising ID in Android settings. Ads may still appear when personalization is limited.
+4. Support and privacy requests
+If you contact GroupNoda by email, we receive your email address and any information you choose to send. We use that information to reply, investigate reported issues, and handle support or privacy requests.
+5. Data retention and deletion
+Your locally stored favorites and preferences remain on your device until you remove them or clear the app’s storage. GroupNoda retains support correspondence for as long as needed to respond and resolve the issue, or longer if required by law. Third-party providers retain information they process according to their own policies.
 
-You can email us to request access to, correction of, or deletion of personal information you provided directly to GroupNoda. For information held by an advertising or content provider, you can use that provider’s privacy request channels.
-6. Security
-We take reasonable steps to protect information under our control and limit access to support correspondence to those who need it to respond. Internet transmission and electronic storage carry security risks.
+You can contact GroupNoda to request access to, correction of, or deletion of personal information you provided directly to us. For information held by an advertising or content provider, you can use that provider’s privacy request channels.
+6. Data security
+We take reasonable steps to protect personal information under our control. The security of information transmitted or stored electronically cannot be guaranteed.
 7. Children’s privacy
-MixFlixSoccor is intended for a general audience. If you believe a child has provided personal information directly to GroupNoda, contact us so we can investigate and delete the information where appropriate.
+MixFlixSoccor is intended for users aged 13 and older. GroupNoda does not knowingly collect personal information directly from children under 13. If you are a parent or guardian and believe a child under 13 has provided personal information directly to us, contact groupnoda@gmail.com. If we confirm that we received such information, we will delete it.
 8. Changes to this policy
-We may update this policy as the app or its services change. We will post the updated policy on this page and revise the date at the top.
+We may update this policy when the app or the services it uses change. The current policy will be available on this page with the date of its last update.
 9. Contact
-For privacy questions or requests, contact GroupNoda at groupnoda@gmail.com.
+For questions about this policy or requests concerning your personal information, contact GroupNoda at groupnoda@gmail.com.
